@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>LinkedIn Feed Hider</title>
+    <link rel="stylesheet" href="popup.css">
+    <script src="popup.js" defer></script>
+  </head>
+  <body>
+    <div class="eyebrow"><span aria-hidden="true">◌</span> A LITTLE MORE FOCUS</div>
+    <h1>LinkedIn Feed Hider</h1>
+    <p class="intro">Make room for what you came to do.</p>
+    <label class="setting" for="enabled">
+      <span><strong>Hide feed &amp; news</strong><small id="status" role="status">Loading…</small></span>
+      <input type="checkbox" id="enabled" role="switch" disabled aria-describedby="status">
+      <span class="switch" aria-hidden="true"></span>
+    </label>
+    <p class="note">Applies to your LinkedIn home feed. Your choice is saved automatically.</p>
+    <p id="error" role="alert" hidden></p>
+  </body>
+</html>

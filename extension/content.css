@@ -1,0 +1,25 @@
+/* Current LinkedIn layout: preserve the composer, including translated UIs. */
+html[data-lfh-hidden] [data-testid="mainFeed"] > :not(:has(#draft-text-replaceable-component)),
+/* Classic LinkedIn layout. */
+html[data-lfh-hidden] .scaffold-finite-scroll__content > *,
+html[data-lfh-hidden] .scaffold-finite-scroll__load-button,
+html[data-lfh-hidden] .scaffold-finite-scroll__loader,
+html[data-lfh-hidden] [data-lfh-news],
+html[data-lfh-hidden] .feed-shared-news-module {
+  display: none !important;
+}
+
+html[data-lfh-hidden] [data-testid="mainFeed"]::after,
+html[data-lfh-hidden] .scaffold-finite-scroll__content::after {
+  content: "Your feed is hidden. Enjoy a little more focus.";
+  display: block;
+  box-sizing: border-box;
+  margin-top: 16px;
+  padding: 32px 24px;
+  border: 1px solid #d7e4dc;
+  border-radius: 12px;
+  background: #f4faf6;
+  color: #25533b;
+  font: 500 16px/1.6 system-ui, sans-serif;
+  text-align: center;
+}
